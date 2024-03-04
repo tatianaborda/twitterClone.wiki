@@ -1,0 +1,9 @@
+Esta aplicación diseña y utiliza una base de datos relacional MySql, he elegido la misma por cuestiones de familiaridad con el paquete Oracle y por la sencillez que ofrece ante el uso de queries/consultas SQL. Acá algunas de las ventajas de usar MySql en un proyecto:
+* Escalabilidad y flexibilidad: siempre ofrece lo último en escalabilidad (capacidad de mejora o crecimiento). La personalización completa que permite MySQL lo hace flexible y para los que deseen requisitos muy específicos con sus datos, esta plataforma es la ideal.
+* Muy fácil de usar: con MySql podés interactuar de manera intuitiva y siguiendo reglas simples del lenguaje SQL, que es su lenguaje estándar para todo (RDBMS) Sistema de Administración de Bases de Datos Relacionales.
+* Posee un alto rendimiento: al contar con una arquitectura de almacenamiento única, soporta un sistema de transacciones de alta velocidad o un sitio web con alto volumen de consultas.
+* Seguridad en tus datos: como regularmente es escogido por y para empresas, ofrece características excepcionales para la protección de datos absoluta. Desde SSH, soporte SSL para asegurar conexiones seguras y protegidas hasta potentes funciones para el cifrado y descifrado de datos.
+* Es de código abierto: Eso quiere decir un buen soporte.
+* Posee una plataforma UI de fácil utilización: MySql Workbench proporciona la visualización de esquemas y entdades asi como las tablas y columnas propias de una db relacional.
+
+Al elegir MySQL, se consideraron varios factores, como la compatibilidad con las tecnologías utilizadas en el proyecto (Java, Spring, Hibernate), la disponibilidad de soporte comunitario y profesional, así como la familiaridad de desarrollo con la tecnología.
